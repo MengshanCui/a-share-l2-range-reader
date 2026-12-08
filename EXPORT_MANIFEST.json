@@ -1,0 +1,74 @@
+{
+  "prepared_on": "2026-12-08",
+  "scope": "public code and synthetic examples only",
+  "files": {
+    ".gitignore": {
+      "sha256": "4c41f8fcc8eb24116a51c634b81bbc4c7ce56d94281217b9d2b5855d6d3f4446",
+      "bytes": 142
+    },
+    "README.md": {
+      "sha256": "eeb04887854b03ead4211a9e4a21043dadb6b9a3bbe34490612484023025fcdc",
+      "bytes": 4321
+    },
+    "SOURCE_NOTICE.md": {
+      "sha256": "d7cd366d429cb63b823f52667546a0e9f9e635f99adbc5368bd9f4d740fe4487",
+      "bytes": 662
+    },
+    "docs/CI.md": {
+      "sha256": "5ba446013ca9b4e4a3a59dd8e6e4554de45da9e35f168eb3284a2511dbc05ffa",
+      "bytes": 483
+    },
+    "docs/architecture.png": {
+      "sha256": "57eaa4f75f4ee408e6f77a15869908107e36c1276ae3eabbf96c452e5133bce3",
+      "bytes": 87605
+    },
+    "docs/architecture.svg": {
+      "sha256": "6d0745d21f53a87e635ebe2c0b83ef64d86d8803cc4f2417160f1ce4b8ce0626",
+      "bytes": 4947
+    },
+    "docs/ci-example.yml": {
+      "sha256": "de9b5e743c0631180003c091cd3cedf096a11d80b30eb639ea5478156d6c765a",
+      "bytes": 385
+    },
+    "docs/demo-result.json": {
+      "sha256": "30d8cc2fdcf2212f05b6b12fd85942162c641798c88254e45ad932581475914b",
+      "bytes": 224
+    },
+    "docs/validation.md": {
+      "sha256": "55c753e06f116556350de8a035260d36955213dc157ea7d06f0ca392c4d23c39",
+      "bytes": 725
+    },
+    "pyproject.toml": {
+      "sha256": "2be46bd88dc3d20f348151f9acc9719120cfd50f38bfe6632d9ec9b8868a8ce5",
+      "bytes": 359
+    },
+    "requirements.txt": {
+      "sha256": "486cd51ae6d7e9ed06ab79550d056e3797a3a5b5b0b21d95c450394c04f7097a",
+      "bytes": 34
+    },
+    "src/l2_range_reader/__init__.py": {
+      "sha256": "7aa167ae152f6c68f516d5435da95a091c16ef86e96f032a2beb34a86ac7c054",
+      "bytes": 181
+    },
+    "src/l2_range_reader/demo.py": {
+      "sha256": "9d1e1b92504de7a55bcab312c3c8683b322e3ded11427be3bf3a279b76a9140f",
+      "bytes": 1356
+    },
+    "src/l2_range_reader/parquet.py": {
+      "sha256": "0573fb3ec5ec726cbe06f34502fffc042299fddeb6692803f554891890a948a5",
+      "bytes": 3042
+    },
+    "src/l2_range_reader/reader.py": {
+      "sha256": "5081e4c023977463eef01e5b6b4f710523a6ef3da24adcad3eaf804126595bc8",
+      "bytes": 3891
+    },
+    "src/l2_range_reader/synthetic.py": {
+      "sha256": "17dd0a5e5e59b90525e1de40180ec796301e62074b84d808c20eef7194b615eb",
+      "bytes": 2716
+    },
+    "tests/test_reader.py": {
+      "sha256": "4934e588a4b07c7d819dd70e71cb77d6a6befad187f49870fe49ba53a98928e9",
+      "bytes": 6652
+    }
+  }
+}

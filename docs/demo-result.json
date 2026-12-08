@@ -1,0 +1,11 @@
+{
+  "rows": 300,
+  "row_groups_scanned": 1,
+  "row_groups_skipped": 11,
+  "row_groups_total": 12,
+  "synthetic": true,
+  "source_bytes": 802911,
+  "transferred_bytes": 131649,
+  "range_requests": 8,
+  "verified_rows": 300
+}
